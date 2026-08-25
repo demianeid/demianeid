@@ -55,36 +55,46 @@ I'm a **Junior Front-End Developer** and **Computer Science graduate** with hand
 <tr>
 <td width="50%" valign="top">
 
-### 🛡️ ExamGuard
-Graduation project — AI-powered examination proctoring system for online and offline exam monitoring. Led the development team and built responsive interfaces for student and instructor workflows, integrated with AI-powered proctoring services (gaze/head-pose tracking, multi-face detection, unauthorized-device detection) and real-time WebSocket alerts.
+<h3>🛡️ ExamGuard</h3>
+
+Graduation project — an AI-powered examination proctoring system for online and offline exam monitoring. Led the development team and built responsive interfaces for student and instructor workflows, integrated with AI proctoring services (gaze/head-pose tracking, multi-face detection, unauthorized-device detection) and real-time alerts over WebSockets.
 
 **Role:** Team Leader & Frontend Developer
-**Stack:** React · TypeScript · Vite · Tailwind CSS · WebSockets
+
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white"/> <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/> <img src="https://img.shields.io/badge/WebSockets-black?style=flat-square&logo=websocket&logoColor=white"/>
 
 </td>
 <td width="50%" valign="top">
 
-### 🛍️ E-Fashion
-An e-commerce web application focused on product browsing and shopping workflows — product discovery, categories, authentication, wishlist, and cart, with a responsive, user-friendly UI.
+<h3>🛍️ E-Fashion</h3>
 
-**Stack:** React · JavaScript
-[Live Demo](https://v0-e-fashion-full-stack.vercel.app/) · [Repo](https://github.com/demianeid/E-Fashion.git)
+An e-commerce web application focused on product browsing and shopping workflows — product discovery, categories, authentication, wishlist, and cart, built with a responsive, user-friendly UI.
+
+**Links:** [Live Demo](https://v0-e-fashion-full-stack.vercel.app/) · [Source Code](https://github.com/demianeid/E-Fashion)
+
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🍽️ Restaurant Landing Page
+<h3>🍽️ Restaurant Landing Page</h3>
+
 A restaurant website with structured menu sections, reusable food-card layouts, an ordering form, navigation, and a location section — built with a focus on clean UI structure and user experience.
 
-**Stack:** HTML5 · CSS3 · JavaScript
+<br><br>
+
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
 
 </td>
 <td width="50%" valign="top">
 
-### 💡 More Coming Soon
-Currently working on new projects in Full-Stack development, AI integration, and real-world problem solving.
+<h3>💡 More Coming Soon</h3>
+
+Currently building new projects in Full-Stack development and AI integration.
+
+📌 More on my [GitHub profile](https://github.com/demianeid?tab=repositories)
 
 </td>
 </tr>
