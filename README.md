@@ -21,13 +21,14 @@
 
 ## About Me
 
-I'm a **Computer Science graduate** and **Front-End Developer** who enjoys turning ideas and designs into clean, responsive, and user-friendly web experiences.
+I'm a **Junior Front-End Developer** and **Computer Science graduate** with hands-on experience building responsive web interfaces using React.js, TypeScript, and Tailwind CSS.
 
-- Focused on **React.js** and modern **JavaScript**
-- Passionate about **UI/UX** and interface design
-- Currently expanding into the **MERN Stack**
-- Exploring **AI-powered web applications**
-- Based in **Egypt**, open to **Front-End opportunities**
+- Led a team as **Team Leader & Frontend Developer** on an AI-powered graduation project
+- Focused on **React.js**, **TypeScript**, and modern **JavaScript**
+- Passionate about **UI/UX** and component-based interface design
+- Trained through **ITI** and **DEPI** Frontend/Web Development programs
+- Exploring **AI integration** in web applications
+- Based in **Egypt**, open to **Junior Front-End Developer** opportunities
 
 <br>
 
@@ -37,15 +38,15 @@ I'm a **Computer Science graduate** and **Front-End Developer** who enjoys turni
 
 **Front-End**
 <br>
-<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,bootstrap,vite" />
 
 **Tools & Design**
 <br>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,npm" />
 
-**Currently Learning**
+**Backend Knowledge**
 <br>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" />
+<img src="https://skillicons.dev/icons?i=nodejs,django,postgres,mongodb,firebase,python" />
 
 </div>
 
@@ -58,40 +59,47 @@ I'm a **Computer Science graduate** and **Front-End Developer** who enjoys turni
 <td width="50%" valign="top">
 
 ### 🛡️ ExamGuard
-AI-powered examination platform that helps detect and prevent cheating during online and offline exams.
+Graduation project — AI-powered examination proctoring system for online and offline exam monitoring. Led the development team and built responsive interfaces for student and instructor workflows, integrated with AI-powered proctoring services (gaze/head-pose tracking, multi-face detection, unauthorized-device detection) and real-time WebSocket alerts.
 
-**Focus:** AI Proctoring · Computer Vision · Exam Management
-**Stack:** React · Django · PostgreSQL
+**Role:** Team Leader & Frontend Developer
+**Stack:** React · TypeScript · Vite · Tailwind CSS · WebSockets
 
 </td>
 <td width="50%" valign="top">
 
-### 🔧 FixFlow
-A platform concept for simplifying how users find and manage maintenance and service requests.
+### 🛍️ E-Fashion
+An e-commerce web application focused on product browsing and shopping workflows — product discovery, categories, authentication, wishlist, and cart, with a responsive, user-friendly UI.
 
-**Focus:** Service Management · User Experience
-**Stack:** React · JavaScript · REST APIs
+**Stack:** React · JavaScript
+[Live Demo](https://v0-e-fashion-full-stack.vercel.app/) · [Repo](https://github.com/demianeid/E-Fashion.git)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 📦 FreshGuard
-A smart supply-chain concept for monitoring sensitive shipments and improving visibility across the delivery process.
+### 🍽️ Restaurant Landing Page
+A restaurant website with structured menu sections, reusable food-card layouts, an ordering form, navigation, and a location section — built with a focus on clean UI structure and user experience.
 
-**Focus:** Supply Chain · Monitoring · AI
-**Stack:** React · JavaScript · APIs
+**Stack:** HTML5 · CSS3 · JavaScript
 
 </td>
 <td width="50%" valign="top">
 
 ### 💡 More Coming Soon
-Currently working on new projects in Full-Stack development, AI, and real-world problem solving.
+Currently working on new projects in Full-Stack development, AI integration, and real-world problem solving.
 
 </td>
 </tr>
 </table>
+
+<br>
+
+## Education & Certifications
+
+- 🎓 **Bachelor of Computer Science** — Faculty of Science, Computer Science Department (2026)
+- 📜 **Digital Egypt Pioneers Initiative (DEPI)** — Frontend/Web Development Trainee (2026)
+- 📜 **Information Technology Institute (ITI)** — Frontend/Web Development Trainee
 
 <br>
 
@@ -122,11 +130,11 @@ Currently working on new projects in Full-Stack development, AI, and real-world 
 
 | | |
 |:-:|:--|
-| ⚛️ | Building better **React applications** |
-| 🧩 | Learning **MERN Stack** development |
+| ⚛️ | Building with **React** and **TypeScript** |
+| 🧩 | Deepening my **Frontend/Web Development** skills via DEPI |
 | 🎨 | Improving **UI/UX** implementation |
-| 🤖 | Exploring **AI-powered** applications |
-| 💼 | Open to **Front-End** opportunities |
+| 🤖 | Exploring **AI integration** in web apps |
+| 💼 | Open to **Junior Front-End Developer** roles |
 
 <br>
 
@@ -137,10 +145,10 @@ Currently working on new projects in Full-Stack development, AI, and real-world 
 <a href="https://github.com/Demian-Eid">
   <img src="https://img.shields.io/badge/GitHub-Demian%20Eid-181717?style=for-the-badge&logo=github" />
 </a>
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME">
+<a href="https://www.linkedin.com/in/demian-eid/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-<a href="mailto:YOUR_EMAIL@gmail.com">
+<a href="mailto:demian.eid77@gmail.com">
   <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
