@@ -8,11 +8,8 @@
 
 <br><br>
 
-<a href="https://github.com/Demian-Eid">
-  <img src="https://komarev.com/ghpvc/?username=Demian-Eid&label=Profile%20Views&color=176ADA&style=for-the-badge" alt="Profile Views"/>
-</a>
-<a href="https://github.com/Demian-Eid?tab=followers">
-  <img src="https://img.shields.io/github/followers/Demian-Eid?style=for-the-badge&color=1D7EF8&label=Followers" alt="Followers"/>
+<a href="https://github.com/demianeid">
+  <img src="https://komarev.com/ghpvc/?username=demianeid&label=Profile%20Views&color=176ADA&style=for-the-badge" alt="Profile Views"/>
 </a>
 
 </div>
@@ -103,29 +100,6 @@ Currently working on new projects in Full-Stack development, AI integration, and
 
 <br>
 
-## GitHub Statistics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Demian-Eid&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github&theme=transparent" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Demian-Eid&layout=compact&hide_border=true&langs_count=8&theme=transparent" />
-
-<br><br>
-
-<img src="https://streak-stats.demolab.com?user=Demian-Eid&hide_border=true&theme=transparent" />
-
-</div>
-
-<br>
-
-## Contribution Activity
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/Demian-Eid/Demian-Eid/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
-</div>
-
-<br>
-
 ## Currently
 
 | | |
@@ -142,7 +116,7 @@ Currently working on new projects in Full-Stack development, AI integration, and
 
 <div align="center">
 
-<a href="https://github.com/Demian-Eid">
+<a href="https://github.com/demianeid">
   <img src="https://img.shields.io/badge/GitHub-Demian%20Eid-181717?style=for-the-badge&logo=github" />
 </a>
 <a href="https://www.linkedin.com/in/demian-eid/">
